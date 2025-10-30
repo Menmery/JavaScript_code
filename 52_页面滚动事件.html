@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            height: 3000px;
+        }
+
+        div {
+            margin: 30px auto;
+            overflow: scroll;
+            width: 300px;
+            height: 300px;
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+        中分篮球背带裤，我是IKUN你记住
+    </div>
+    <script>
+        // 页面滚动事件
+        window.addEventListener('scroll', function () {
+            console.log('滚')
+            // 计算页面滚动多少
+            // document.documentElement 就是HTML
+            // scrollTop 可读写
+            console.log(document.documentElement.scrollTop)
+
+            const n = document.documentElement.scrollTop
+            if (n >= 100) {
+                div.style.display = 'none'
+            }
+            else {
+                div.style.display = 'block'
+            }
+        })
+
+        // 计算滚动距离
+        const div = document.querySelector('div')
+        div.addEventListener('scroll', function () {
+            // 输出超过顶部多少像素
+            console.log(div.scrollTop)
+        })
+    </script>
+</body>
+
+</html>

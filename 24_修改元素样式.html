@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <script>
+        // 1.获取元素
+        const box = document.querySelector('.box')
+        // 2.修改样式
+        // 生成的是行内样式表 权重比class高
+        box.style.width = '300px'
+        box.style.backgroundColor = 'skyblue'// 小驼峰命名法
+        box.style.marginTop = '20px'
+    </script>
+</body>
+</html>

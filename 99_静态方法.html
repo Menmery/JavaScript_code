@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const o = {
+      uname:'pink',
+      age:18
+    }
+    // 获得包含所有属性名的数组
+    console.log(Object.keys(o)) // ['uname','age']
+    // 获得包含所有属性值的数组
+    console.log(Object.values(o)) //['pink',18]
+
+    // 追加属性
+    const oo = {gender:'man'}
+    Object.assign(oo,o)
+    console.log(oo) //{name:'peiqi', age:18, gender:'man'}   
+  </script>
+</body>
+</html>

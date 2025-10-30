@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    let pink = {
+      uname : 'pink',
+      age : 18,
+      gender : '男',
+      'goods-name' : '小米10',// 特殊属性
+
+      song : function (){
+        console.log('冰雨')
+      }// 匿名函数赋值给song
+    }
+
+    console.log(pink)
+    console.log(pink.age)
+    pink.hobby = '篮球'//增加数据 很灵活
+    console.log(pink)
+
+    console.log(pink['goods-name'])// 特殊查
+    console.log(pink['uname'])
+
+    pink.song()
+
+    for(let k in pink){
+      console.log(k)// k 能分别取到对象中的属性名
+                    // 'uname' 'age'......
+                    // 但都是字符串
+    }
+
+    // 遍历对象里的内容
+    for(let k in pink) {
+      console.log(pink[k])
+    }
+  </script>
+</body>
+</html>

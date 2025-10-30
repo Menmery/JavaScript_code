@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. 数组map方法
+        const arr1 = ['red', 'blue', 'green']
+        // map 遍历数据 返回一个数组
+        const newArr = arr1.map(function (ele, index) {
+            // console.log(ele)  // 数组元素
+            // console.log(index)  // 下标
+            return ele + '老师'
+        })
+        console.log(newArr)
+
+        // 2. 数组join方法
+        const arr2 = ['red', 'blue', 'green']
+        // 把数组元素转换为字符串
+        console.log(arr2.join('*')) //以*分隔
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 等待页面所有资源加载完毕 再回去执行回调函数
+        window.addEventListener('load',function(){
+            const btn = document.querySelector('button')
+            btn.addEventListener('click',function(){
+                alert('fuck')
+            })
+        })
+
+        // 当HTML文档加载完毕后 DOMContentLoaded 事件就被触发 无需等待样式表与图像
+        // 可用于图像没加载完就能执行功能
+        document.addEventListener('DOMContentLoaded',function(){
+            const p = document.querySelector('p')
+            p.addEventListener('click',function(){
+                alert('nihao')
+            })
+        })
+    </script>
+</head>
+<body>
+    <button>点击</button>
+    <p>你好</p>
+</body>
+</html>

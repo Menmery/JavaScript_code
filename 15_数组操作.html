@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // ---------------------------------
+    // push
+    // 添加到数组末尾的元素
+    // 返回对象的length
+    let arr = ['pink', 'hotpink']
+    let len = arr.push('deeppink')
+    console.log(arr)
+    console.log(len)// 3
+
+    // ---------------------------------
+    // unshift
+    // 元素添加到数组开头
+    // 返回对象的length
+    let array1 = [1, 2, 3];
+
+    console.log(array1.unshift(4, 5));
+    // Expected output: 5
+
+    console.log(array1);
+    // Expected output: Array [4, 5, 1, 2, 3]
+
+    // ---------------------------------
+    // pop
+    // 从数组中删除最后一个元素
+    // 返回该元素的值
+    let plants = ["broccoli", "cauliflower", "cabbage", "kale", "tomato"];
+
+    console.log(plants.pop());
+    // Expected output: "tomato"
+
+    console.log(plants);
+    // Expected output: Array ["broccoli", "cauliflower", "cabbage", "kale"]
+
+    plants.pop();
+
+    console.log(plants);
+    // Expected output: Array ["broccoli", "cauliflower", "cabbage"]
+
+    // --------------------------------
+    // splice
+    // splice(起始位置，删除几个)
+    // 从起始位置开始删，没写删除几个就全删完
+    // 返回值：一个包含了删除的元素的数组
+    //        如果只移除一个元素，则返回一个元素的数组
+    //        如果没有删除任何元素，则返回一个空数组
+    let array2 = ['red', 'green', 'blue']
+    array2.splice(1, 1)
+    console.log(array2)
+
+    // --------------------------------
+    // 升序
+    let array3 = [2, 5, 4, 1, 3]
+    array3.sort()
+    console.log(array3)
+    // 降序
+    array3.sort(function (a, b) {
+      return b - a
+    })
+    console.log(array3)
+  </script>
+
+</body>
+
+</html>

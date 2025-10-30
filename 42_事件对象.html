@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="text">
+  <script>
+    const input = document.querySelector('input')
+    // 事件对象：存储了事件触发时的相关信息的对象
+    // function (e) 中的 e 就是事件对象
+    input.addEventListener('keyup' , function (e) {
+      console.log(e)
+      if(e.key === 'Enter') {
+        console.log('回车键')
+      }
+    })
+  </script>
+</body>
+</html>

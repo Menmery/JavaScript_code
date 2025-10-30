@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 默认点击按钮就会跳转 -->
+    <form action="https://chat.deepseek.com/">
+        <input type="submit" value="免费注册">
+    </form>
+    <script>
+        const form = document.querySelector('form')
+        form.addEventListener('submit',function(e){
+            // 阻止默认行为(提交)
+            e.preventDefault()
+        })
+    </script>
+</body>
+</html>

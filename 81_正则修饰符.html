@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // 不区分大小写
+    console.log(/^java$/i.test('JAVA'))//true
+    
+    // 全局: g 替换: replace
+    const str = 'java是很好的语言，JAVA学完工资高'
+    const re = str.replace(/java/ig,'前端')
+    console.log(re)    
+  </script>
+</body>
+</html>

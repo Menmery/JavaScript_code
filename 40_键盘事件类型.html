@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="text">
+  <script>
+    const input = document.querySelector('input')
+
+    // 1.键盘事件
+    // 键盘按下
+    input.addEventListener('keydown' , function () {
+      console.log('down')
+    })
+    // 键盘弹起
+    input.addEventListener('keyup' , function () {
+      console.log('up')
+    })
+
+    // 2.输入事件
+    input.addEventListener('input' , function () {
+      console.log('type')
+      console.log(input.value)//输出一个字符串
+    })
+  </script>
+</body>
+</html>

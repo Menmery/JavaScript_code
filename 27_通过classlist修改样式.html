@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      color: azure;
+      width: 200px;
+      height: 200px;
+      background-color: skyblue;
+    }
+
+    .active {
+      color: red;
+      width: 200px;
+      height: 400px;
+      background-color: pink;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">test</div>
+  <script>
+    // 1.获取元素
+    const box = document.querySelector('.box')
+    // 2.修改样式
+    // 2.1 add追加
+    box.classList.add('active')// 不用担心覆盖问题
+    // 2.2 remove删除类
+    box.classList.remove('box')
+    // 2.3 toggle切换类 如果类已存在 就移除 不存在 就添加
+    box.classList.toggle('box')
+  </script>
+</body>
+</html>

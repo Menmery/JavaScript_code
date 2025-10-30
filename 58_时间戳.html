@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // 时间戳：从1970.1.1至现在的毫秒数
+    // getTime()
+    const date = new Date()
+    console.log(date.getTime())
+    
+    // (常用)
+    // +new Date()
+    console.log(+new Date())
+    
+    // Date.now()
+    // 只能得到当前事件戳
+    console.log(Date.now())   
+    
+    // 返回指定时间的时间戳
+    console.log(+new Date('2004-12-30 9:10:00'))    
+  </script>
+</body>
+</html>

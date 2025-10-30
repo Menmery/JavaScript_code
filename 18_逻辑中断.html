@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    // 逻辑或
+    // 先看第一个,如果第一个为真，直接取第一个，第二个不执行
+    // undefined 当 flase
+    let a =2
+    console.log(1 || a++)// 1
+    console.log(a)// a = 2
+
+    // 逻辑与
+    // 如果第一个为假，直接就是假，第二个不用看
+    // 如果两个都为真，就取第二个
+    console.log(false && a++)// flase
+    console.log(a)// a = 2
+    console.log(1 && 2)//2
+  </script>
+</body>
+</html>

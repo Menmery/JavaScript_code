@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function getSum(a,b,...other){
+      console.log(a)//1
+      console.log(b)//2
+      
+      // 剩余参数是个真数组
+      // 只存在于函数中
+      console.log(other)// [3,4,5]     
+    }
+    getSum(1,2,3,4,5)
+
+    // 展开运算符
+    const arr1 = [1, 2, 3]
+
+    console.log(...arr)// ...arr1  === 1,2,3
+
+    // 1 求数组最大值
+    console.log(Math.max(...arr1)) // 3
+    // 2. 合并数组
+    const arr2 = [3, 4, 5]
+    const arr = [...arr1, ...arr2]
+    console.log(arr)
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">文字内容</div>
+    <script>
+        // 1.获取对象
+        const box = document.querySelector('.box')
+        // 2.修改文字内容 
+        console.log(box.innerText)
+        box.innerText = '<strong>文字内容修改</strong>'// 不解析标签(加标签没用)
+        // 3.innerHTML(识别标签)
+        console.log(box.innerHTML)
+        box.innerHTML = '<strong>文字内容修改2</strong>'
+    </script>
+</body>
+</html>

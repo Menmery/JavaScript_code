@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 累计求和
+    // arr.reduce(function(累计值, 当前元素){}, 起始值)
+    // 没有初始值就把数组第一个元素当成初始值 当前元素为第二个 
+    arr1.reduce(function (prev, item) {
+      return prev + item
+    }, 0)
+    arr2.reduce(function (prev, item) {
+      return prev + item
+    })
+
+    const arr = [1, 2, 3]
+    const re = arr.reduce((prev, item) => prev + item)
+    console.log(re)// 6
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const str = '我在学习前端，前端很好玩'
+    // 正则表达式：
+    // 匹配字符串中字符组合的模式
+
+    // 1. 定义规则
+    const reg = /前端/
+    // 2. 是否匹配
+    console.log(reg.test(str))//true
+    // 3.在指定字符串中执行一个搜索匹配
+    console.log(reg.exec(str))//返回数组     
+  </script>
+  
+</body>
+</html>

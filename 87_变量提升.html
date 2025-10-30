@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 1. 把所有var声明的变量 提升到作用域最前面
+    // 2. 只声明 不赋值
+    function fn() {
+      // 类似做了以下操作
+      // var num
+      console.log(num)// undefined
+      var num = 10
+    }
+  </script>
+</body>
+
+</html>

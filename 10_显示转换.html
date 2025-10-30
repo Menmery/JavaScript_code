@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    let str = '123'
+    document.write(typeof(Number(str)))
+    //---------------------------
+    //只保留整数
+    document.write(parseInt('12px'))//12
+    document.write(parseInt('12.12px'))//12
+    document.write(parseInt('abc12px'))//NaN
+
+    // ----------------------------
+    //可保留浮点数
+    document.write(parseFloat('12px'))//12
+    document.write(parseFloat('12.12px'))//12.12
+    document.write(parseFloat('abc12.12px'))//NaN
+  </script>
+</body>
+</html>

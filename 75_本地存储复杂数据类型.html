@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const obj = {
+            uname:'Menmery',
+            age:18,
+            gender:'男'
+        }
+
+        // 复杂数据类型存储必须转化为JSON字符串存储
+        localStorage.setItem('obj',JSON.stringify(obj))
+
+        // 取 把JSON字符串转化为对象
+        console.log(JSON.parse(localStorage.getItem('obj')))        
+    </script>
+</body>
+</html>

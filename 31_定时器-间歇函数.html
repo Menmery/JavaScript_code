@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fn() {
+            console.log('test')
+        }
+
+        // setInterval(函数名，间隔时间)
+        // 每隔一段间隔时间就调用一个函数
+        // 单位为毫秒
+        // 每个定时器都有自己的编号
+        let n = setInterval(fn,1000)
+
+        let m = setInterval(function () {
+            console.log('fuck')
+        },1000)
+
+        // 关闭定时器
+        clearInterval(n)
+
+        // 再次开启定时器
+        n = setInterval(fn,1000)
+    </script>
+</body>
+</html>

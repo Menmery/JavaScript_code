@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 闭包：内层函数+外层函数的变量
+    function outer() {
+      const a = 1
+      function f() {
+        console.log(a)
+      }
+      f()
+    }
+    outer()
+
+    // 常见闭包形式 外部可以访问使用函数内部的变量
+    function out() {
+      let a = 10
+      function fn() {
+        console.log(a)
+      }
+      return fn
+    }
+    const fun = out()//out() === fn()
+  </script>
+</body>
+
+</html>

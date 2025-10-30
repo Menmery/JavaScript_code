@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // constructor属性 指向自身的构造函数
+    function Star() {
+    }
+
+    Star.prototype = {
+      // 从新指回创造这个原型对象的 构造函数
+      constructor: Star,
+      sing: function () {
+        console.log('唱歌')
+      },
+      dance: function () {
+        console.log('跳舞')
+      },
+    }
+
+    console.log(Star.prototype)
+
+    // 不同于追加
+    // 此时直接赋值 且没有声明属于谁的构造函数
+    Star.prototype = {
+      sing: function () {
+        console.log('唱歌')
+      },
+      dance: function () {
+        console.log('跳舞')
+      },
+    }
+
+    console.log(Star.prototype)
+
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 本地存储只能存字符串
+
+    // 1. 存储
+    localStorage.setItem('uname', 'Menmery')
+    // 2. 获取
+    console.log(localStorage.getItem('uname'))
+    // 3. 删除
+    // localStorage.removeItem('uname')
+    // 4. 改
+    localStorage.setItem('uname', 'menmery')
+
+    // sessionStorage与此类似
+    // 生命周期为关闭浏览器
+  </script>
+</body>
+
+</html>

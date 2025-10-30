@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 元字符
+
+    console.log(/哈/.test('哈'))//true
+    console.log(/哈/.test('哈哈'))//true
+    console.log(/哈/.test('二哈'))//true
+    console.log('---------------------------')
+
+    //1. 边界符
+    // ^: 必须以定义的规则开头
+    console.log(/^哈/.test('哈'))//true     
+    console.log(/^哈/.test('哈哈'))//true     
+    console.log(/^哈/.test('二哈'))//false   
+    console.log('--------------------------')
+
+    //$: 必须以定义的规则结尾
+    console.log(/哈$/.test('二哈'))//true    
+    console.log(/哈$/.test('哈二'))//false
+    //精确匹配 只能出现哈  
+    console.log(/^哈$/.test('哈'))//true   
+    console.log(/^哈$/.test('哈哈'))//false 只能有一个 作为开头和结尾    
+    console.log('-------------------------')
+
+    // 2.量词
+    // *: 出现 >=0 次
+    console.log(/^哈*$/.test('哈哈'))//true    
+    console.log(/^哈*$/.test(''))//true    
+    console.log(/^哈*$/.test('哈'))//true    
+    console.log(/^哈*$/.test('二哈'))//false    
+    console.log(/^哈*$/.test('哈二哈'))//false  
+    console.log('-------------------------')
+
+    // +: 出现 >=1 次
+    console.log(/^哈+$/.test('哈哈'))//true    
+    console.log(/^哈+$/.test(''))//false    
+    console.log(/^哈+$/.test('哈'))//true    
+    console.log(/^哈+$/.test('二哈'))//false    
+    console.log(/^哈+$/.test('哈二哈'))//false  
+    console.log('-------------------------')
+
+    // ?: 出现 0 || 1 次
+    console.log(/^哈?$/.test('哈哈'))//false    
+    console.log(/^哈?$/.test(''))//true    
+    console.log(/^哈?$/.test('哈'))//true    
+    console.log(/^哈?$/.test('二哈'))//false    
+    console.log(/^哈?$/.test('哈二哈'))//false  
+    console.log('-------------------------')
+
+    // {n}: 重复n次才正确
+    console.log(/^哈{3}$/.test(''))//false    
+    console.log(/^哈{3}$/.test('哈'))//false    
+    console.log(/^哈{3}$/.test('哈哈'))//false    
+    console.log(/^哈{3}$/.test('哈哈哈'))//true    
+    console.log(/^哈{3}$/.test('哈哈哈哈'))//false  
+    console.log('-------------------------')
+
+    // {n,}: 重复n次或以上才正确
+    console.log(/^哈{3,}$/.test(''))//false    
+    console.log(/^哈{3,}$/.test('哈'))//false    
+    console.log(/^哈{3,}$/.test('哈哈'))//false    
+    console.log(/^哈{3,}$/.test('哈哈哈'))//true    
+    console.log(/^哈{3,}$/.test('哈哈哈哈'))//true  
+    console.log('-------------------------')
+
+    // {n,m}: >=n && <=m
+    console.log(/^哈{3,4}$/.test(''))//false    
+    console.log(/^哈{3,4}$/.test('哈'))//false    
+    console.log(/^哈{3,4}$/.test('哈哈'))//false    
+    console.log(/^哈{3,4}$/.test('哈哈哈'))//true    
+    console.log(/^哈{3,4}$/.test('哈哈哈哈'))//true  
+    console.log(/^哈{3,4}$/.test('哈哈哈哈哈'))//false  
+    console.log('-------------------------')
+
+    // 3. 字符类: [abc] 后面字符串只要包含abc中的一个就对
+    console.log(/[abc]/.test('a'))//true    
+    console.log(/[abc]/.test('b'))//true    
+    console.log(/[abc]/.test('c'))//true    
+    console.log(/[abc]/.test('abc'))//true    
+    console.log(/[abc]/.test('def'))//false
+    //精确匹配(如果没加限制 只能出现其中一个)
+    console.log(/^[abc]$/.test('abc'))//false     
+    console.log(/^[abc]$/.test('a'))//true     
+    console.log(/^[abc]{2}$/.test('ab'))//true 
+    console.log('-------------------------')
+
+    // [a-z]
+    console.log(/^[a-z]$/.test('d'))//true     
+    console.log(/^[A-Z]$/.test('d'))//false    
+    console.log(/^[A-Z]$/.test('D'))//true    
+    console.log(/^[a-zA-Z0-9]$/.test('D'))//true 
+    console.log('-------------------------')
+
+    // 取反: [^]
+    console.log(/^[^A-Z]$/.test('d'))//true   
+
+
+    // QQ号表达方式
+    // ^[1-9][0-9]{4,}$
+    //从10000开始 
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- html5中推出自定义标签 -->
+  <!-- 以 data- 开头 -->
+  <!-- 在DOM对象上以 dataset 对象方式获取 -->
+  <div data-id="1" data-spm="不知道1">1</div>
+  <div data-id="2" data-spm="不知道2">2</div>
+  <div data-id="3" data-spm="不知道3">3</div>
+  <script>
+    const one = document.querySelector('div')
+    console.log(one.dataset.id)
+    console.log(one.dataset.spm)
+  </script>
+</body>
+
+</html>

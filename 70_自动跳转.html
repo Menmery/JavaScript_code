@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    span {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <a href="https://www.bilibili.com/">支付成功<span>5</span>秒之后自动跳转</a>
+  <script>
+    const a  = document.querySelector('a')
+    let num = 5
+    let timer = setInterval(function(){
+      num--
+      a.innerHTML = `支付成功<span>${num}</span>秒之后自动跳转`
+      if(num===0){
+        clearInterval(timer)
+        // location 为对象 它拆分保存了url地址的各个组成部分
+        // href 获取完整的URL地址
+        // 对href 赋值可用于地址跳转
+        location.href = `https://www.bilibili.com/`
+      }
+    },1000)
+  </script>
+</body>
+</html>

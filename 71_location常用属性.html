@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button>点击刷新</button>
+  <script>
+    console.log(location.search) // 获取地址中携带的参数 ? 后面的部分  
+    console.log(location.hash) //获取地址中的哈希值 # 后面的部分
+
+    let button = document.querySelector('button')
+    button.addEventListener('click',function(){
+      // f5 刷新
+      location.reload()
+
+      // ctrl+f5 刷新
+      location.reload(true)
+    })
+  </script>
+</body>
+</html>

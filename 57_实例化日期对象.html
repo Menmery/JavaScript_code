@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // 1.当前时间
+    const date = new Date()
+    console.log(date)
+
+    // 2.指定时间
+    const date1 = new Date('2004-12-30 09:10:00')
+    console.log(date1)
+
+    // 3.使用
+    console.log(date.getDate())
+    console.log(date.getDay())//0~6 星期天到星期六    
+    console.log(date.getFullYear())
+    console.log(date.getHours())
+    console.log(date.getMonth() + 1)//从0开始
+
+    // 4.便捷方法
+    console.log(date.toLocaleString());
+
+  </script>
+</body>
+
+</html>
